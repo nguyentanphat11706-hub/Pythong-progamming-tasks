@@ -1,0 +1,42 @@
+name: Extract task PDFs
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "Weekly tasks/*.pdf"
+      - "scripts/extract_pdfs.py"
+      - ".github/workflows/extract-pdfs.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PDF extractor
+        run: python -m pip install --upgrade pymupdf
+
+      - name: Extract text from PDFs
+        run: python scripts/extract_pdfs.py
+
+      - name: Commit extracted text
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "Extracted text/"
+          if ! git diff --cached --quiet; then
+            git commit -m "Add extracted text from task PDFs"
+            git push
+          else
+            echo "No extracted text changes to commit."
+          fi
