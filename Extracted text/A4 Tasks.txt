@@ -1,0 +1,363 @@
+Source file: A4 Tasks.pdf
+Pages: 8
+
+===== PAGE 1 =====
+A4_T1 For-loop 1
+Create a Python program which prompts user to insert two integers.
+Use these integers
+together with the “for-loop” structure to create
+behaviour like in the example program
+example run below.
+Note! the autograding tool will test that the correct structure has been applied.
+Example program runs
+run 1
+run 2
+run 3
+Program starting.
+Insert starting value: 1
+Insert stopping value: 10
+Starting for-loop:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Program ending.
+A4_T2 For-loop 2
+Copy the previous program and modify the behaviour to match the
+example program
+run below. This program must use “for-loop” structure.
+It is recommended to replace the print-command end character with
+space, so that all
+the iterations can be printed on the same row. Last
+iteration might require additional
+logic to get rid of the extra space
+at the end.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+1 of 8
+11/28/2026, 9:37 PM
+
+===== PAGE 2 =====
+Note! the autograding tool will test that the correct structure has been applied.
+Example program runs
+run 1
+run 2
+run 3
+Program starting.
+Insert starting value: 11
+Insert stopping value: 15
+Starting for-loop:
+11 12 13 14 15
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+2 of 8
+11/28/2026, 9:37 PM
+
+===== PAGE 3 =====
+A4_T3 While-loop
+Make Python program which prompts user to insert two integers. Use
+these integers
+together with the “while-loop” structure to create
+behaviour like in the example
+program run below.
+Note! the autograding tool will test that the correct structure has been applied.
+Example program runs
+run 1
+run 2
+run 3
+Program starting.
+Insert starting value: 1
+Insert stopping value: 10
+Starting while-loop:
+1 2 3 4 5 6 7 8 9 10
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+· · · · · · · · ·
+·
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+3 of 8
+11/28/2026, 9:37 PM
+
+===== PAGE 4 =====
+A4_T4 Repetitive prompt
+Make a program, which prompts user to insert words. Program must stop
+prompting
+words if user inserts empty word. After stopping the
+repetitive prompt, print the
+amount of words and characters that the
+user inserted.
+Example program run:
+run 1
+run 2
+run 3
+Program starting.
+Insert word (empty stops): Close
+Insert word (empty stops): the
+Insert word (empty stops): loop
+Insert word (empty stops):
+You inserted:
+- 3 words
+- 12 characters
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+4 of 8
+11/28/2026, 9:37 PM
+
+===== PAGE 5 =====
+A4_T5 Break and continue
+Make a program, which prompts user to insert three integers:
+1. Starting point
+2. Stopping point
+3. Inspection point
+Test the points with following rules(Note! testing order matters):
+1. Starting point must be less than stopping point
+◦ "Starting point value must be less than the stopping point value."
+2. The inspection point must be within the range of the start and stop points.
+◦ "Inspection value must be within the range of start and stop."
+If any rule above is broken, print the violation message(s) to the user and then skip the
+next part till the "Program ending." print.
+Run two for-loops like shown in the example program runs if none of
+the rules above are
+broken. Inside the loops, compare the inspection
+point to the current iteration. Use
+break and continue commands if the current iteration is same as the inspection point.
+Otherwise print the current iteration on the same line.
+Note! There must be no trailing space character at the end of any row.
+Example program runs
+run 1
+run 2
+run 3
+run 4
+run 5
+run 6
+Program starting.
+Insert starting point: 3
+Insert stopping point: 8
+Insert inspection point: 5
+First loop - inspection with break:
+3 4
+Second loop - inspection with continue:
+3 4 6 7
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+· ·
+·
+·
+· · ·
+·
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+5 of 8
+11/28/2026, 9:37 PM
+
+===== PAGE 6 =====
+A4_T6 Collatz Conjecture (TEST TASK)
+This mathematical problem is described in the following video: youtu.be/094y1Z2wpJg
+Also at the wikipedia: en.wikipedia.org/wiki/Collatz_conjecture
+Collatz Conjecture 1 - 10
+Create a program which prompts the user to insert an integer and then
+display the
+collatz conjecture as shown in the examples below.
+run 1
+run 2
+run 3
+run 4
+Program starting.
+Insert a positive integer: 10
+·
+· ·
+·
+·
+Click to play in YouTube
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+6 of 8
+11/28/2026, 9:37 PM
+
+===== PAGE 7 =====
+10 -> 5 -> 16 -> 8 -> 4 -> 2 -> 1
+Sequence had 6 total steps.
+Program ending.
+A4_T7 Multiplicative persistency (TEST
+TASK)
+This mathematical problem is described in the following video: youtu.be/
+Wim9WJeDTHQ
+Also at the wikipedia: en.wikipedia.org/wiki/Persistence_of_a_number
+Create program which prompts the user to insert an integer and then
+display the steps
+to calculate the multiplicative persistency based on
+the user input.
+In short, the steps in the multiplicative persistency is calculated
+by multiplying digits
+together in a given integer. This process is then
+repeated for the result which makes the
+result value smaller on each
+iteration till the result contains only one digit.
+The program must stop the iteration when the result contains only one
+digit. Finally
+before the program closes, it shows the steps taken.
+Example program runs
+run 1
+run 2
+run 3
+run 4
+·
+· ·
+·
+·
+· ·
+· ·
+· ·
+·
+·
+· ·
+·
+·
+Click to play in YouTube
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+7 of 8
+11/28/2026, 9:37 PM
+
+===== PAGE 8 =====
+Program starting.
+Check multiplicative persistence.
+Insert an integer: 277777788888899
+2 * 7 * 7 * 7 * 7 * 7 * 7 * 8 * 8 * 8 * 8 * 8 * 8 * 9 * 9 = 4996238671872
+4 * 9 * 9 * 6 * 2 * 3 * 8 * 6 * 7 * 1 * 8 * 7 * 2 = 438939648
+4 * 3 * 8 * 9 * 3 * 9 * 6 * 4 * 8 = 4478976
+4 * 4 * 7 * 8 * 9 * 7 * 6 = 338688
+3 * 3 * 8 * 6 * 8 * 8 = 27648
+2 * 7 * 6 * 4 * 8 = 2688
+2 * 6 * 8 * 8 = 768
+7 * 6 * 8 = 336
+3 * 3 * 6 = 54
+5 * 4 = 20
+2 * 0 = 0
+No more steps.
+This program took 11 step(s)
+Program ending.
+·
+·
+·
+·
+·
+·
+· · · · · · · · · · · · · · · · · · · · · · · · · · · · · ·
+· · · · · · · · · · · · · · · · · · · · · · · · · ·
+· · · · · · · · · · · · · · · · · ·
+· · · · · · · · · · · · · ·
+· · · · · · · · · · · ·
+· · · · · · · · · ·
+· · · · · · · ·
+· · · · · ·
+· · · · · ·
+· · · ·
+· · · ·
+·
+·
+·
+·
+·
+·
+·
+A4 Tasks
+https://moodle.lut.fi/pluginfile.php/3114995/mod_resource/content/3/A...
+8 of 8
+11/28/2026, 9:37 PM

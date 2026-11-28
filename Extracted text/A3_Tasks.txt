@@ -1,0 +1,480 @@
+Source file: A3_Tasks.pdf
+Pages: 7
+
+===== PAGE 1 =====
+A3_T1 If-statements
+Make Python program and implement if-statements in proper places.
+1. Ask user to insert two integers
+2. Compare the integers and then announce the greater number
+3. Create sum of the two integers
+4. Check the parity of the sum (see modulo-operator ‘%’)
+Other possible output variants:
+• Integer comparison
+◦ Integers are the same.
+◦ First integer is greater.
+• Parity check
+◦ Sum is even.
+Example program run
+run 1
+run 2
+run 3
+Program starting.
+Insert two integers.
+Insert first integer: 5
+Insert second integer: 5
+Comparing inserted integers.
+Integers are the same
+Adding integers together
+5 + 5 = 10
+Checking the parity of the sum...
+Sum is even.
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· · · ·
+·
+·
+·
+·
+·
+·
+·
+·
+A3_Tasks
+https://moodle.lut.fi/pluginfile.php/3114990/mod_resource/content/6/A...
+1 of 7
+11/28/2026, 9:37 PM
+
+===== PAGE 2 =====
+A3_T2 String comparisons
+Make Python program which does the following steps:
+1. Prompt user to insert
+1. A word
+2. A character
+2. Find if the character exists in the word. Possible prints below.
+1. Word "{WordFirst}" contains character "{Character}"
+2. Word "{WordFirst}" doesn't contain character "{Character}"
+3. Prompt user to insert one more word
+4. Compare the first word to the second word. Examples below:
+1. The first word "{WordFirst}" is before the second word "{WordSecond}"
+alphabetically.
+2. The second word "{WordSecond}" is before the first word "{WordFirst}"
+alphabetically.
+3. Both inserted words are the same alphabetically, "{WordFirst}"
+Example program run
+run 1
+run 2
+run 3
+Program starting.
+String comparisons
+Insert first word: beans
+Insert a character: n
+Word "beans" contains character "n"
+Insert second word: banana
+The second word "banana" is before the first word "beans" alphabetically.
+Program ending.
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+A3_Tasks
+https://moodle.lut.fi/pluginfile.php/3114990/mod_resource/content/6/A...
+2 of 7
+11/28/2026, 9:37 PM
+
+===== PAGE 3 =====
+A3_T3 Menu program
+Create a program with a plain menu.
+1. Prompt username first
+2. Make program menu with following options:
+1. Print welcome message
+1. Welcome {Name}!
+2. Exit
+1. Exiting...
+3. Prompt user to choose option “Your choice:”
+4. Perform actions based on the user input
+Creating menus like this is a really handy way to make tiny
+text-based programs and there will
+be more exercises like this in the
+future.
+The expectation at this point is that the user is able to choose
+option by inserting corresponding
+number. No error handling is required,
+it will be introduced later.
+Other possible output variats:
+• Unknown option.
+Example program runs
+run 1
+run 2
+run 3
+Program starting.
+This is a program with simple menu, where you can choose which operation the program perfo
+Before the menu, please insert your name: John
+Options:
+1 - Print welcome message
+0 - Exit
+Your choice: 1
+Welcome John!
+Program ending.
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+·
+·
+A3_Tasks
+https://moodle.lut.fi/pluginfile.php/3114990/mod_resource/content/6/A...
+3 of 7
+11/28/2026, 9:37 PM
+
+===== PAGE 4 =====
+A3_T4 More menu options
+Extend the previous menu program by adding three more options to the menu.
+Options:
+2. Print the name backwards
+◦ Your name backwards is "{NameBackwards}"
+3. Print the first character
+◦ The first character in name "{Name}" is "{FirstChar}"
+4. Show the amount of characters in the name
+◦ There are {NameLength} characters in the name "{Name}"
+run 1
+run 2
+run 3
+run 4
+run 5
+run 6
+Program starting.
+This is a program with simple menu, where you can choose which operation the program perfo
+Before the menu, please insert your name: John
+Options:
+1 - Print welcome message
+2 - Print the name backwards
+3 - Print the first character
+4 - Show the amount of characters in the name
+0 - Exit
+Your choice: 1
+Welcome John!
+Program ending.
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+A3_Tasks
+https://moodle.lut.fi/pluginfile.php/3114990/mod_resource/content/6/A...
+4 of 7
+11/28/2026, 9:37 PM
+
+===== PAGE 5 =====
+A3_T5 Temperature converter (TEST TASK)
+Create a temperature unit conversion program.
+Start the program by listing options for the user:
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Exit
+Prompt user to insert choice. After the decision to convert, ask the
+amount of current
+temperature (use the floating point datatype). Lastly
+show the converted value to the user.
+For the unit conversions, use the formula Celsius = (Fahrenheit - 32) / 1.8
+Data representation examples:
+• 50.0 °F
+• 10.0 °C
+If the user chooses option Exit, notify the user: Exiting...
+Other possible prints: "Unknown option."
+Use 1 decimal precision to round the converted value.
+Example program runs
+run 1
+run 2
+run 3
+Program starting.
+Options:
+1 - Celsius to Fahrenheit
+2 - Fahrenheit to Celsius
+0 - Exit
+Your choice: 1
+Insert the amount of Celsius: 23
+23.0 °C equals to 73.4 °F
+Program ending.
+Note! version 2.0.1 allows both Celsius and Celcius. The syntax in the grading tool is covered
+with [cs] regex pattern.
+A3_T6 Submenu (TEST TASK)
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+A3_Tasks
+https://moodle.lut.fi/pluginfile.php/3114990/mod_resource/content/6/A...
+5 of 7
+11/28/2026, 9:37 PM
+
+===== PAGE 6 =====
+Create menu program with submenus. Mainly for unit conversions. Use the values from the
+following table for unit conversions https://www.isa.org/getmedia/192f7bda-
+c77c-480a-8925-1a39787ed098/CCST-Conversions-document.pdf
+Menu options:
+1. Length
+1. Meters to kilometers
+2. Kilometers to meters
+2. Weight
+1. Grams to pounds
+2. Pounds to grams
+3. Exit
+1. “Exiting...”
+Handle all the data in floating point datatype. Remember to round every value in 1 digit precision
+right before displaying.
+Other possible prints:
+• “Unknown option.”
+Example run - weight conversion 1
+run 1
+run 2
+run 3
+run 4
+run 5
+run 6
+run 7
+run 8
+run 9
+Program starting.
+Welcome to the unit converter program!
+Follow the menu instructions below.
+Options:
+1 - Length
+2 - Weight
+0 - Exit
+Your choice: 1
+Length options:
+1 - Meters to kilometers
+2 - Kilometers to meters
+0 - Exit
+Your choice: 1
+Insert meters: 1000
+1000.0 m is 1.0 km
+Program ending.
+A3_T7 Decision trees
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+· ·
+· ·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+·
+·
+· ·
+·
+·
+·
+A3_Tasks
+https://moodle.lut.fi/pluginfile.php/3114990/mod_resource/content/6/A...
+6 of 7
+11/28/2026, 9:37 PM
+
+===== PAGE 7 =====
+In this task the idea is to create a program where user can define an
+integer and choose the
+decision structure being applied to the inserted
+integer. Certain rules must be applied to
+specified value tresholds and
+the decision structure has partial role in the end results. Structure,
+order and operators matter, so do exactly as the task describes.
+1. Prompt user to insert value as an integer.
+2. Display menu
+1. option 1 - In one multi-branched decision
+2. option 2 - Independent if-statement decisions
+3. option 0 - Exit
+3. Prompt user to choose option
+4. Apply following math operations in the options 1 & 2
+1. One multi-branched decision structure:
+1. Value is 400 or more => add 44 to the existing value
+2. Value is 200 or more => add 22 to the existing value
+3. Value is 100 or more => add 11 to the existing value
+2. Independent if-statement decisions one after another:
+1. Value is 400 or more => add 44 to the existing value
+2. Value is 200 or more => add 22 to the existing value
+3. Value is 100 or more => add 11 to the existing value
+3. Exit: “Exiting…”
+5. At the end of the options 1 & 2, show the results like in the example program runs.
+Other possible output variats:
+• “Unknown option.”
+Example program runs
+run 1
+run 2
+run 3
+run 4
+run 5
+run 6
+Program starting.
+Testing decision structures.
+Insert an integer: 250
+Options:
+1 - In one multi-branched decision
+2 - In multiple independent if-statements
+0 - Exit
+Your choice: 1
+Using one multi-branched decision structure.
+Result is 272
+Program ending.
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+A3_Tasks
+https://moodle.lut.fi/pluginfile.php/3114990/mod_resource/content/6/A...
+7 of 7
+11/28/2026, 9:37 PM

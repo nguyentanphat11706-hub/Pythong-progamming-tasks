@@ -1,0 +1,1721 @@
+Source file: A7_Tasks.pdf
+Pages: 12
+
+===== PAGE 1 =====
+T1 - Positive Integer Collector
+Create a program that collects positive integers from the user until
+user enters a negative integer. After
+this, the program should then
+display the collected integers along with their indices and ordinals. If
+no
+integers are entered, the program should gracefully handle the
+situation by displaying an appropriate
+message.
+• Input: The program repeatedly prompt the user to
+enter positive integers. If the user enters a
+negative integer, the
+input process stops.
+• Validation: Only positive integers should be collected. A negative integer stops the input
+collection.
+• Output:
+◦ After input is stopped, the program will display the collected integers.
+◦ For each integer, show the following:
+▪ Index (starting from 0).
+▪ Ordinal (index + 1).
+◦ If there are no integers, inform the user that there are no integers to display.
+• Program Flow:
+◦ The program starts with the message: “Program starting.”
+◦ Collect positive integers from the user.
+◦ Stop collecting on a negative number.
+◦ After stopping input, display the results.
+◦ The program ends with the message: “Program ending.”
+Preferred datastructures:
+• list[int]
+Example program runs:
+Tab 1
+Tab 2
+Tab 3
+Tab 4
+Example solution contains 36 lines of code.
+Program starting.
+Collect positive integers.
+Insert positive integer(negative stops): 5
+Insert positive integer(negative stops): 10
+Insert positive integer(negative stops): 15
+Insert positive integer(negative stops): -1
+Stopped collecting positive integers.
+Displaying 3 integers:
+- Index 0 => Ordinal 1 => Integer 5
+- Index 1 => Ordinal 2 => Integer 10
+- Index 2 => Ordinal 3 => Integer 15
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+· ·
+·
+· ·
+·
+·
+·
+· ·
+·
+· ·
+·
+·
+·
+· ·
+·
+· ·
+·
+·
+·
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+1 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 2 =====
+T2 - Analyse separated values
+Create a Python program that processes a list of comma-separated integers entered by the user.
+The program will perform the following operations:
+1. Parse the input, validate that all entries are valid integers.
+2. If an invalid value is detected, output an error message indicating the invalid value, but still process
+the valid integers.
+3. Calculate the sum of the valid integers and determine if the sum is even or odd.
+4. Display the total count of valid integers, the sum of the integers, and whether the sum is even or
+odd.
+5. If no valid integers are provided, display an appropriate message.
+Requirements:
+• Input:
+◦ The user inputs a comma-separated list of values.
+◦ The program parses these the entered values and checks if they are valid.
+• Output:
+◦ If all values are valid, display the number of integers, their sum, and whether the sum is even or
+odd.
+◦ If invalid values have been entered, display an error message for the invalid value.
+◦ If no valid integers remain after parsing, inform the user that there are no values to analyze.
+Preferred datastructures: list[int]
+Example program runs
+Tab 1
+Tab 2
+Tab 3
+Tab 4
+Tab 5
+Example solution contains 44 lines of code.
+T3 - Timestamp analysis
+Insert comma separated integers: 2,2,1,3,12,8
+·
+·
+·
+·
+Program starting.
+Insert comma separated integers: 2,2,1,3
+There are 4 integers in the list.
+Sum of the integers is 8 and it's even
+Program ending.
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+1
+2
+1
+2
+3
+4
+5
+6
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+2 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 3 =====
+In this task, create a program that reads timestamps from a textfile.
+The file content is in “.csv” format
+and contains information related
+to electricity usage.
+Datasets
+• 
+A7_T3_D1.csv
+• 
+A7_T3_D2.csv
+• 
+A7_T3_D3.csv
+CSV format:
+• Has header row
+• Columns
+◦ Weekday
+◦ Hour
+◦ Consumption(kWh)
+◦ Price(€/kWh)
+• Separator ;
+Download the datasets to your computer and set up the following steps in your program:
+1. Prompt user to insert the filename
+2. Read the specified file
+1. Skip header row
+2. Read line and remove newline character
+3. If line is empty (contains only newline character), skip line
+3. Analyse timestamps per weekday
+1. Count each row that starts with weekday (Row.startswith(…))
+4. Display results
+When analysing and creating results, the recommendation is to pass
+the data rows and the results list
+to the analyse function. This analyse
+function then reads the datarows, does the calculations and fills
+the
+results list when needed.
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+3 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 4 =====
+Displaying the results could be a function that simply iterates
+through the results and displays them.
+Below is a code example that can
+help structure the code for the task.
+WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturnday", "Sunday
+def readFile(PFilename: str, PRows: list[str]) -> None:
+print('Reading file "{}".'.format(PFilename))
+# 0. Clear PRows list just in case
+# 1. Open filehandle
+# 2. Read filehandle line-by-line
+# 2.1. Skip first line (header row)
+# 2.2. Check if line is empty '\n'
+# 2.3. Add non empty datarow without newline at the end.
+# 3. Close filehandle
+return None
+def analyseTimestamps(PRows: list[str], PResults: list[str]) -> None:
+print("Analysing timestamps.")
+# Append results to the PResults list
+# Initialise helper list
+# WeekdayTimestampAmount: list[int] = [0, 0, 0, 0, 0, 0, 0]
+# Iterate rows with i
+#
+Iterate WEEKDAYS with j
+#
+Check if the row starts with the weekday name
+#
+Count the day in proper place
+# Iterate WEEKDAYS with i and append the daily results
+# Clear the helper list
+return None
+def displayResults(PResults: list[str]) -> None:
+print("Displaying results.")
+# Iterate results and print for the user
+return None
+def main() -> None:
+# 1. Initialise
+# 1.1. Initialise rows list
+# 1.2. Initialise results list
+# 2. Operate
+# 2.1. Ask user to define filename
+# 2.2. Read file
+# 2.3. Analyse rows
+# 2.3. Display results
+# 3. Cleanup
+# 3.1. Clear lists
+return None
+main()
+Preferred datastructures:
+• WEEKDAYS: tuple[str]
+• Rows: list[str]
+• Results: list[str]
+You may run the program with single bash command:
+echo -e "A7_T3_D1.csv\n" | python A7_T3.py
+Example program run:
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+····
+·
+·
+···· ·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+···· ·
+·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+····
+·
+·
+·
+·
+·
+·
+·
+····
+·
+···· ·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+···· ·
+·
+· ·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+···· ···
+·
+·
+·
+···· ······
+·
+·
+·
+·
+·
+·
+·
+·
+···· ··········
+·
+·
+·
+·
+·
+···· ·
+·
+·
+· ·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+····
+·
+·
+·
+·
+·
+····
+·
+···· ·
+·
+·
+·
+·
+·
+·
+····
+·
+·
+·
+·
+···· ·
+·
+···· ·
+·
+·
+·
+···· ·
+·
+·
+·
+···· ·
+·
+···· ·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+···· ·
+·
+·
+···· ·
+·
+·
+···· ·
+·
+···· ·
+·
+·
+····
+·
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+4 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 5 =====
+Tab 1
+Tab 2
+Tab 3
+Example solution contains 52 lines of code.
+T4 - Timestamp dataclass (TEST TASK)
+Structure timestamp data in program.
+This task is continuation to the A7_T3 task. You may start this task
+by copying the previous datasets.
+Rename datasets to match this task
+e.g., “A7_T3_D1.csv” => “A7_T4_D1.csv”.
+The dataset had four different values separated by a semicolon ;:
+1. Weekday
+2. Hour
+3. Consumption(kWh)
+4. Price(€/kWh)
+The goal is to print each timestamp from a file and also calculate
+the total of consumption and price.
+Below is the output format for a
+single record.
+Electiricity usages:
+- Monday 12:00, price 0.20 €, consumption 15.00 kWh, total 3.00 €
+- ...
+To keep the code maintainable, define a named datastructure for the
+different values. Once defined,
+specify a way to read the timestamps
+into a list. This can be done by reading a file line by line, skipping
+empty lines, trimming line endings, and then splitting each line by the
+delimiter.
+Code example of the operations:
+# Constants
+DELIMITER = ";"
+# iterate over lines
+...
+Row = Line.rstrip()
+# Remove newline
+Columns = Row.split(DELIMITER)
+# Splits the row into a list
+Program starting.
+Insert filename: A7_T3_D1.csv
+Reading file "A7_T3_D1.csv".
+Analysing timestamps.
+Displaying results.
+### Timestamp analysis ###
+- Monday 24 stamps
+- Tuesday 24 stamps
+- Wednesday 0 stamps
+- Thursday 0 stamps
+- Friday 0 stamps
+- Saturnday 0 stamps
+- Sunday 0 stamps
+### Timestamp analysis ###
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+· ·
+· ·
+· ·
+· ·
+· ·
+· ·
+· ·
+· ·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·· ·
+·
+·
+····
+····
+· ·
+··············· ·
+·
+····
+· ·
+······ ·
+·
+·
+·
+· ·
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+5 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 6 =====
+Timestamp = TIMESTAMP()
+# Create object
+Timestamp.weekday = Columns[0]
+# Collect the first column
+...
+# Collect rest of the columns...
+Timestamp.price = float(Columns[3]) # Collect the fourth column and convert datatype
+Columns.clear()
+Preferred datastructures:
+• Timestamps: list[TIMESTAMP]
+Example program runs
+Tab 1
+Tab 2
+Tab 3
+Program starting.
+Insert filename: A7_T4_D1.csv
+Reading file "A7_T4_D1.csv".
+Electricity usage:
+- Monday 00:00, price 0.09, consumption 154.00 kWh, total 13.86 €
+- Monday 01:00, price 0.07, consumption 125.00 kWh, total 8.75 €
+- Monday 02:00, price 0.13, consumption 158.00 kWh, total 20.54 €
+- Monday 03:00, price 0.12, consumption 61.00 kWh, total 7.32 €
+- Monday 04:00, price 0.15, consumption 149.00 kWh, total 22.35 €
+- Monday 05:00, price 0.09, consumption 69.00 kWh, total 6.21 €
+- Monday 06:00, price 0.08, consumption 77.00 kWh, total 6.16 €
+- Monday 07:00, price 0.07, consumption 141.00 kWh, total 9.87 €
+- Monday 08:00, price 0.08, consumption 148.00 kWh, total 11.84 €
+- Monday 09:00, price 0.13, consumption 90.00 kWh, total 11.70 €
+- Monday 10:00, price 0.11, consumption 93.00 kWh, total 10.23 €
+- Monday 11:00, price 0.05, consumption 47.00 kWh, total 2.35 €
+- Monday 12:00, price 0.08, consumption 66.00 kWh, total 5.28 €
+- Monday 13:00, price 0.08, consumption 66.00 kWh, total 5.28 €
+- Monday 14:00, price 0.15, consumption 137.00 kWh, total 20.55 €
+- Monday 15:00, price 0.15, consumption 60.00 kWh, total 9.00 €
+- Monday 16:00, price 0.07, consumption 69.00 kWh, total 4.83 €
+- Monday 17:00, price 0.19, consumption 136.00 kWh, total 25.84 €
+- Monday 18:00, price 0.09, consumption 67.00 kWh, total 6.03 €
+- Monday 19:00, price 0.19, consumption 150.00 kWh, total 28.50 €
+- Monday 20:00, price 0.11, consumption 103.00 kWh, total 11.33 €
+- Monday 21:00, price 0.05, consumption 136.00 kWh, total 6.80 €
+- Monday 22:00, price 0.10, consumption 108.00 kWh, total 10.80 €
+- Monday 23:00, price 0.14, consumption 100.00 kWh, total 14.00 €
+- Tuesday 00:00, price 0.15, consumption 87.00 kWh, total 13.05 €
+- Tuesday 01:00, price 0.12, consumption 58.00 kWh, total 6.96 €
+- Tuesday 02:00, price 0.11, consumption 43.00 kWh, total 4.73 €
+- Tuesday 03:00, price 0.13, consumption 74.00 kWh, total 9.62 €
+- Tuesday 04:00, price 0.13, consumption 103.00 kWh, total 13.39 €
+- Tuesday 05:00, price 0.06, consumption 88.00 kWh, total 5.46 €
+- Tuesday 06:00, price 0.10, consumption 56.00 kWh, total 5.60 €
+- Tuesday 07:00, price 0.08, consumption 83.00 kWh, total 6.64 €
+- Tuesday 08:00, price 0.17, consumption 131.00 kWh, total 22.27 €
+- Tuesday 09:00, price 0.12, consumption 69.00 kWh, total 8.28 €
+- Tuesday 10:00, price 0.19, consumption 132.00 kWh, total 25.08 €
+- Tuesday 11:00, price 0.10, consumption 85.00 kWh, total 8.50 €
+- Tuesday 12:00, price 0.17, consumption 156.00 kWh, total 26.52 €
+- Tuesday 13:00, price 0.16, consumption 45.00 kWh, total 7.20 €
+- Tuesday 14:00, price 0.07, consumption 138.00 kWh, total 9.66 €
+- Tuesday 15:00, price 0.12, consumption 144.00 kWh, total 17.28 €
+- Tuesday 16:00, price 0.15, consumption 76.00 kWh, total 11.40 €
+- Tuesday 17:00, price 0.17, consumption 63.00 kWh, total 10.71 €
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+6 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 7 =====
+Example solution contains 55 lines of code.
+T5 - Electricity consumption (TEST TASK)
+Analyse provided CSV data and create a summary of daily power usage
+and cost. Use the data from the
+A7_T3 task. Rename files accordingly
+e.g., “A7_T3_D1.csv” => “A7_T5_D1.csv”.
+For the summary, calculate the daily power usage and the cost.
+• Daily usage: Sum the consumption for each timestamp at the daily level. Use gatherer variable.
+• Daily cost: Multiply the consumption by the daily timestamp’s corresponding price. Then sum the
+results into an gatherer-type variable.
+Preferred datastructures:
+• Timestamps: list[TIMESTAMP]
+• Analysis helper: list[DAY_USAGE]
+• Results: list[str]
+Example program runs
+Tab 1
+Tab 2
+Tab 3
+Example solution contains 84 lines of code.
+T6 - Rock Paper Scissors
+- Tuesday 18:00, price 0.09, consumption 132.00 kWh, total 11.88 €
+- Tuesday 19:00, price 0.08, consumption 152.00 kWh, total 12.16 €
+- Tuesday 20:00, price 0.15, consumption 85.00 kWh, total 12.75 €
+- Tuesday 21:00, price 0.17, consumption 92.00 kWh, total 15.64 €
+- Tuesday 22:00, price 0.10, consumption 134.00 kWh, total 13.40 €
+- Tuesday 23:00, price 0.06, consumption 138.00 kWh, total 8.28 €
+Program ending.
+Program starting.
+Insert filename: A7_T5_D1.csv
+Reading file "A7_T5_D1.csv".
+Analysing timestamps.
+Displaying results.
+### Electricity consumption summary ###
+- Monday usage 2510.00 kWh, cost 279.42 €
+- Tuesday usage 2364.00 kWh, cost 286.46 €
+- Wednesday usage 0.00 kWh, cost 0.00 €
+- Thursday usage 0.00 kWh, cost 0.00 €
+- Friday usage 0.00 kWh, cost 0.00 €
+- Saturnday usage 0.00 kWh, cost 0.00 €
+- Sunday usage 0.00 kWh, cost 0.00 €
+### Electricity consumption summary ###
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+50
+51
+52
+53
+54
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+7 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 8 =====
+Build “rock-paper-scissors” game in Python. In this game, there are two players, user and bot named
+“RPS-3PO”.
+Rules for the RPS game:
+1. Rock beats scissors
+2. Paper beats rock
+3. Scissors beat paper
+ASCII Art below for the game.
+Tab 1
+Tab 2
+Tab 3
+In this exercise, place the following at the beginning of the code (right at the top). Setting the seed
+value means we are setting an initial state for the random number
+generator. After this, the generated
+numbers will follow exactly the
+same sequence. The random number will then depend on the number
+of calls
+to the random function.
+import random
+random.seed(1234)
+Randomize the bot’s choice in each game by calling the random.randint(1, 3)
+function with the given
+arguments. This function call returns a random
+integer between 1 and 3, inclusive. Implementing
+randomness in another way
+may lead to varying test results and is therefore not recommended.
+The program start by asking for the player’s name. Then, greet the
+player and announce the opponent.
+After that, inform that the game is
+starting.
+_______
+---'
+____)
+(_____)
+(_____)
+(____)
+---.__(___)
+····
+···
+······
+······
+······
+·
+Click to play in YouTube
+1
+2
+3
+4
+5
+6
+7
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+8 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 9 =====
+The menu contains 4 options, first three are game related options. If
+user chooses rock, paper or
+scissors from the menu, a round will be
+played.
+Display text "Rock! Paper! Scissors! Shoot!\n". Then, reveal the player’s choice first, followed by
+the bot’s choice. Show a decorative line of 25 hash (#) symbols between and around the choices to
+visually separate the player’s and the bot’s selections.
+Then check the players’ choice according to the rules of the RPS
+game. If both players have chosen the
+same option, the result is a draw ("Draw! Both players chose ____."). Otherwise, declare the winner
+and the reason for the victory based on the condition.
+Example program runs
+Tab 1
+Tab 2
+Tab 3
+Program starting.
+Welcome to the rock-paper-scissors game!
+Insert player name: John
+Welcome John!
+Your opponent is RPS-3PO.
+Game starts...
+Options:
+1 - Rock
+2 - Paper
+3 - Scissors
+0 - Quit game
+Your choice: 1
+Rock! Paper! Scissors! Shoot!
+#########################
+John chose rock.
+_______
+---'
+____)
+(_____)
+(_____)
+(____)
+---.__(___)
+#########################
+RPS-3PO chose paper.
+_______
+---'
+____)____
+______)
+_______)
+_______)
+---.__________)
+#########################
+RPS-3PO paper beats John rock.
+Options:
+1 - Rock
+2 - Paper
+3 - Scissors
+0 - Quit game
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+· ·
+· ·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+····
+···
+······
+······
+······
+·
+·
+·····
+····
+···········
+··········
+·········
+·
+·
+·
+·
+· ·
+· ·
+· ·
+· ·
+·
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+9 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 10 =====
+Example solution contains 162 lines of code.
+T7 - Enigma machine
+How did the Enigma Machine work?: https://youtu.be/ybkkiGtJmkM
+Implement Enigma machine in Python.
+The program must handle:
+• 3 x Rotors with 26 positions (A-Z)
+• 1 x Reflector - Types A, B & C
+• 0 x Plugboard. Prompt is required, but no need to implement.
+The order of machine operations described:
+1. User presses letter on the keyboard
+1. Keypress is passed via plugboard (skipped in this exercise)
+2. Rotate the wheels (positions)
+3. Scramble current letter using “Forward pass-through” process
+1. Iterate through rotors in order 1-3
+1. Create offset using current rotor position and the letter
+2. Use the offset to shift the given letter in alphabets
+4. Scramble current letter using using the reflector
+Your choice: 0
+Results:
+John - wins (0), losses (1), draws (0)
+RPS-3PO - wins (1), losses (0), draws (0)
+Program ending.
+Click to play in YouTube
+47
+48
+49
+50
+51
+52
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+10 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 11 =====
+5. Scramble current letter using “Reverse pass-through” process
+1. Iterate through rotors in reverse order
+2. Change current letter based on each wheel position offset
+In this program, user inserts row and the scrambling starts always from positions [0, 0, 0].
+So enter
+press means that the program must reset the positions before
+scrambling the inserted text. The
+Enigma machine will shut down if the
+user enters an empty line.
+Recommended datastructures:
+• Rotors(characters): list[str]
+• Positions(rotor positions): list[int]
+• Reflector: str
+Enigma machine demo
+Source code for this demo can be viewed using browser’s developer tools.
+Q
+W
+E
+R
+T
+Y
+U
+I
+O
+P
+^
+A
+S
+D
+F
+G
+H
+J
+K
+L
+’
+<>
+Z
+X
+C
+V
+B
+N
+M
+,
+.
+-
+Space
+Insert text:
+Rotor starting
+position
+Rotor I   position:
+0
+Rotor II  position:
+0
+Rotor III position:
+0
+Illuminated text:
+Current rotor
+position
+Rotor I   position:
+0
+Rotor II  position:
+0
+Rotor III position:
+0
+CLEAR
+press enter to reset rotors to
+position 0 and rerun inserted text
+Initial configs
+• Tab 1: iconf1.txt
+• Tab 2: iconf2.txt
+• Tab 3: iconf3.txt
+Tab 1
+Tab 2
+Tab 3
+Example program runs
+Hover here to see the initial config “iconf1.txt”
+Rotor1:EKMFLGDQVZNTOWYHXUSPAIBRCJ
+Rotor2:AJDKSIRUXBLHWTMCQGZNPYFVOE
+Rotor3:BDFHJLCPRTXVZNYEIWGAKMUSQO
+Reflector:YRUHQSLDPXNGOKMIEBFZCWVJAT
+1
+2
+3
+4
+5
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+11 of 12
+11/28/2026, 9:38 PM
+
+===== PAGE 12 =====
+Tab 1
+Tab 2
+Tab 3
+Tab 4
+Tab 5
+Example solution contains ~125 lines of code.
+Insert config(filename): iconf1.txt
+Insert plugs (y/n)?: n
+No extra plugs inserted.
+Enigma initialized.
+Insert row (empty stops): HELLO
+Character "H" illuminated as "E"
+Character "E" illuminated as "C"
+Character "L" illuminated as "M"
+Character "L" illuminated as "A"
+Character "O" illuminated as "M"
+Converted row - "ECMAM".
+Insert row (empty stops): ECMAM
+Character "E" illuminated as "H"
+Character "C" illuminated as "E"
+Character "M" illuminated as "L"
+Character "A" illuminated as "L"
+Character "M" illuminated as "O"
+Converted row - "HELLO".
+Insert row (empty stops):
+Enigma closing.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+A7_Tasks
+https://moodle.lut.fi/pluginfile.php/3115008/mod_resource/content/3/A...
+12 of 12
+11/28/2026, 9:38 PM

@@ -1,0 +1,1801 @@
+Source file: A10_Tasks.en.pdf
+Pages: 15
+
+===== PAGE 1 =====
+A10 Tasks
+Insert header comments into the beginning of each program file.
+Header comment example:
+1. A10_T1 Read and display data
+2. A10_T2 Aggregate data
+3. A10_E1 Example for tasks 3 & 4
+4. A10_T3 Bubble sort
+5. A10_T4 Merge sort
+6. A10_T5 Recursive factorial
+7. A10_T6 Sorting algorithm speed tests
+8. A10_T7 Minesweeper field
+Example program run visualizations:
+•  text  - program output (print)
+•  text  - user input
+Datasets
+• 
+A10_D10.txt
+• 
+A10_D100.txt
+• 
+A10_D1000.txt
+Datasets visualised:
+Raw
+A10_D10
+Raw
+A10_D100
+Raw
+A10_D1000
+Asc
+A10_D10
+Asc
+A10_D100
+Asc
+A10_D1000
+########################################################
+# Task A10_Tx
+# Developer First_name Last_name
+# Date YYYY-MM-DD
+########################################################
+·
+·
+·
+·
+·
+·
+·
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+1 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 2 =====
+These 3 dataset files will be used in many of the tasks below. Study the data in the files first.
+Version: 2.3.1
+A10_T1 Read and display data
+First download the datasets above. Then create a program which
+prompts user to insert a filename and
+then displays the file content in
+two different ways:
+• Vertically - Each value on its own row.
+• Horizontally - Values on the same row, separated by comma and space “, ”.
+While reading the file rows, strip the newline characters and ignore empty rows.
+Example program runs:
+Tab 1
+Tab 2
+Program starting.
+Insert filename: A10_D10.txt
+# --- Vertically --- #
+1000
+221
+392
+621
+47
+448
+163
+120
+197
+781
+# --- Vertically --- #
+# --- Horizontally --- #
+1000, 221, 392, 621, 47, 448, 163, 120, 197, 781
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+2 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 3 =====
+Example solution contains 52 lines of code.
+A10_T2 Aggregate data
+Create a program that can analyse integers in a text file. Filter
+empty rows and strip the newline
+characters so that each row can be
+converted into an integer datatype.
+Analysis:
+• Calculate the sum of the numbers
+• Calculate the product of the numbers
+Consider implementing the following aspects in the code:
+import sys # for possible exit on errors
+def readValues(PFilename: str, PValues: list[int]) -> None:
+# ...
+return None
+def sumOfValues(PValues: list[int]) -> int:
+# ...
+return Sum
+def productOfValues(PValues: list[int]) -> int:
+# ...
+return Product
+def main() -> None:
+# 1. Initialize
+Values: list[int] = []
+# 2. Operate
+print("Program starting.")
+# 2.1 ask filename
+# 2.2 read values
+# 2.3 calculate sum of values
+# 2.4 calculate product of values
+# 2.5 display results
+# 3. Cleanup
+Values.clear()
+print("Program ending.")
+return None
+Display the results for the user in the same format as is in the program run below.
+Example program run:
+Tab 1
+Tab 2
+Tab 3
+# --- Horizontally --- #
+Program ending.
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+···· ·
+····
+·
+·
+·
+·
+·
+···· ·
+····
+·
+·
+·
+·
+·
+···· ·
+····
+·
+·
+·
+·
+···· ·
+·
+····
+·
+· ·
+···· ·
+·
+····
+·
+···· ·
+·
+·
+···· ·
+·
+·
+···· ·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+·
+···· ·
+·
+·
+···· ·
+·
+····
+····
+·
+····
+·
+Program starting.
+Insert filename: A10_D10.txt
+# --- Sum of numbers --- #
+3990
+·
+·
+·
+·
+·
+·
+·
+·
+·
+18
+19
+1
+2
+3
+4
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+3 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 4 =====
+Program will be tested with the provided data files: “A10_D10.txt”, “A10_D100.txt” and
+“A10_D1000.txt”. The end results may be quite long.
+Example solution contains 71 lines of code.
+A10_E1 Example for tasks 3 & 4
+This excercise doesn’t give any points. Instead it works as an
+example for the next two exercises.
+There are few code related files below that contain Quick Sort
+algorithm implementation and some
+test code files. Files may be long
+and you do not have to grasp each detail from the file in order to
+evaluate the code. Copy each file into your system and see the commented
+sections for the CLI tools at
+the top of the file or at the bottom of
+the file.
+Tab 1
+Tab 2
+Tab 3
+Tab 4
+Tab 5
+Example program runs:
+Tab 1
+Tab 2
+Tab 3
+A10_T3 Bubble sort (TEST TASK)
+# --- Sum of numbers --- #
+# --- Product of numbers --- #
+3409038636128947261440000
+# --- Product of numbers --- #
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+# Files in the tabs:
+# - Tab 1: this file
+# - Tab 2: main file "A10_E1.py"
+# - Tab 3: library file "A10_ELib.py"
+# - Tab 4: CLI Tool to extract function "extract_func.py"
+# - Tab 5: A test file "test_A10_E1.py" containing "test_*" functions.
+·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+· ·
+·
+·
+·
+·
+·
+Program starting.
+Insert filename: A10_D10.txt
+Raw 'A10_D10.txt' -> 1000, 221, 392, 621, 47, 448, 163, 120, 197, 781
+Ascending 'A10_D10.txt' -> 47, 120, 163, 197, 221, 392, 448, 621, 781, 1000
+Descending 'A10_D10.txt' -> 1000, 781, 621, 448, 392, 221, 197, 163, 120, 47
+Program ending.
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+5
+6
+7
+8
+9
+10
+1
+2
+3
+4
+5
+6
+7
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+4 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 5 =====
+Bubble sort
+is a well-known sorting algorithm that is renowned for its simplicity in
+understanding and
+implementation. The bubble sort algorithm organizes a
+list of items in either ASCending or
+DESCending
+order by repeatedly iterating through the list. During each iteration,
+it compares adjacent
+elements and swaps them if they are in the wrong
+order. After the first iteration, the largest (or
+smallest, depending on
+the sorting order) element will be correctly placed at the end of the
+list. The
+process then repeats for the remaining unsorted elements.
+Remaining = Items(n) − Iteration − 1
+Here, n refers to the total number of items in the list. The Big-O notation for bubble sort is O(n2),
+indicating that its runtime increases quadratically with the number of
+items. This is because the
+algorithm involves two nested loops. An outer
+loop for the iterations and an inner loop for comparisons
+and swaps.
+The Iteration
+in bubble sort corresponds to the current pass (or cycle) of the outer
+loop. It tracks how
+many times the list has been processed. The very
+first iteration is numbered as 0, and the last iteration
+occurs just before the list length.
+LastIteration = Length − 1
+The “magic number” -1 in the remaining formula is often
+used in implementations of bubble sort to
+prevent out-of-bound errors.
+This is because the algorithm compares each element with its next
+neighbor in the list. By iterating only up to n − Iteration − 1,
+it ensures that the last comparison in each
+pass stays within the valid
+range of the list. Additionally, this optimization reduces one
+unnecessary
+comparison on each outer cycle, improving the algorithm’s
+efficiency.
+On other notes, bubble sort may be easy to implement, but it is not
+very efficient for large inputs when
+compared to some other sorting
+algorithms.
+Visit wikipedia: Bubble sort
+and see the pseudocode implementation. Use it or some other source as a
+guide to build the sorting algorithm. Once done, ensure that the
+function is pure and has the interface
+as defined below(naming,
+parameters and return values). The bot will extract the function based
+on the
+A10_T3.py implementation. If you have used A10_TLib.py to store the algorithm, the bot should be
+able to extract it from there too.
+After the sorting algorithm is extracted successfully, it will test
+if the sorting algorithm works. Then it
+compares the extracted bubble
+sort algorithm into another algorithm to determine if the speed aligns
+with the expectations (BigO notation).
+Interface to implement. Note parameter PAsc is set by default to True . This means that the algorithm
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+5 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 6 =====
+should sort everything in ascending order by default if only one argument is passed.
+def bubbleSort(PValues: list[int], PAsc: bool = True) -> None:
+# Sort PValues by implementing bubble sort algorithm.
+# Handle PValues list like it is a pointer to memory
+# Sort the list inplace e.g., PValues[CurrentIndex] = PValues[NextIndex]
+# Don't overwrite PValues identifier.
+# Tester expects that the PValues list is modified.
+# It doesn't catch a return value.
+return None
+For the main program, prompt filename if there are no CLI arguments to the program. In case the
+len(sys.argv) is 2, then take the second argument (sys.argv[1]) and use it as a filename.
+Commands:
+# Tab 1 - Insert dataset name 'A10_D10.txt' manually
+python A10_T3.py 
+# Tab 2 - CLI Argument (sys.argv[1])
+python A10_T3.py A10_D10.txt
+# Tab 3 - CLI Argument (sys.argv[1])
+python A10_T3.py A10_D100.txt
+Example program runs:
+Tab 1
+Tab 2
+Tab 3
+Example bubble sort solution contains ~30 lines of code.
+A10_T4 Merge sort (TEST TASK)
+·
+·
+·
+·
+· ·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+· ·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+· ·
+···· ·
+·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+· ·
+·
+····
+·
+Program starting.
+Insert filename: A10_D10.txt
+Raw 'A10_D10.txt' -> 1000, 221, 392, 621, 47, 448, 163, 120, 197, 781
+Ascending 'A10_D10.txt' -> 47, 120, 163, 197, 221, 392, 448, 621, 781, 1000
+Descending 'A10_D10.txt' -> 1000, 781, 621, 448, 392, 221, 197, 163, 120, 47
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+1
+2
+3
+4
+5
+6
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+6 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 7 =====
+38
+27
+43
+3
+9
+82
+10
+38
+27
+43
+3
+9
+82
+10
+38
+27
+43
+3
+9
+82
+10
+38
+27
+43
+3
+9
+82
+27
+38
+3
+43
+9
+82
+10
+10
+3
+27
+38
+43
+9
+10
+82
+3
+9
+10
+27
+38
+43
+82
+Merge sort is a
+divine-and-conquer sorting algorithm that splits an array into smaller
+subarrays,
+recursively sorts them, and then merges them back to gether
+in sorted order. It is very efficient sorting
+algorithm in terms of time
+and space complexity. It is also stable. One down side is that it is
+not sorting
+in-place, which means that it requires additional memory for
+merging.
+The merge sort pseudocode example below describes important aspects on how to implement it.
+function merge(left, right):
+    result = empty array
+    while left and right are not empty:
+        if left[0] ≤ right[0]:  # Change to ≥ for descending order
+            append left[0] to result
+            remove left[0] from left
+        else:
+            append right[0] to result
+            remove right[0] from right
+    append remaining elements of left and right to result
+    return result
+function mergeSort(array):
+    if size of array ≤ 1:
+        return array
+    mid = size of array // 2
+    left = mergeSort(array[0:mid])
+    right = mergeSort(array[mid:])
+    return merge(left, right)
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+7 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 8 =====
+Expected interface for the algorithm:
+def merge(PLeft: list[int], PRight: list[int], PMerge: list[int], PAsc: bool = True) ->
+return None
+def mergeSort(PValues: list[int], PAsc: bool = True) -> None:
+# Sort PValues.
+# PAsc: in ascending order by default. False will sort in descending order.
+return None
+Commands:
+# Tab 1 - Insert dataset name 'A10_D10.txt' manually
+python A10_T4.py 
+# Tab 2 - CLI Argument (sys.argv[1])
+python A10_T4.py A10_D10.txt
+# Tab 3 - CLI Argument (sys.argv[1])
+python A10_T4.py A10_D100.txt
+Example program runs:
+Tab 1
+Tab 2
+Tab 3
+Example merge sort solution contains 40 lines of code.
+A10_T5 Recursive factorial
+Create a CLI program which can calculate factorial recursively. Collect factorial from the user input.
+Factorial definition (recursive):
+n! = n × (n − 1)!
+Factorial: 1
+1! = 1
+Factorial: 1
+Implement the factorial function in recursive manner. This means that
+the factorial function should call
+itself as many times as required
+till the number is solved. Recursion causes the call stack to grow.
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+····
+·
+·
+·
+·
+·
+· ·
+·
+·
+···· ·
+·
+···· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+····
+·
+Program starting.
+Insert filename: A10_D10.txt
+Raw 'A10_D10.txt' -> 1000, 221, 392, 621, 47, 448, 163, 120, 197, 781
+Ascending 'A10_D10.txt' -> 47, 120, 163, 197, 221, 392, 448, 621, 781, 1000
+Descending 'A10_D10.txt' -> 1000, 781, 621, 448, 392, 221, 197, 163, 120, 47
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+1
+2
+3
+4
+5
+6
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+8 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 9 =====
+1! = 1
+The Code evaluator will check for recursiveFactorial function, which takes one positional argument
+PNum: int and returns the factorial result as an integer. It also checks for proper recursive behaviour.
+Note! This exercise is designed so you can practice how the recursion
+works. However, it is often
+recommended to avoid using recursive calls
+in programs. Recursive calls can lead to a stack overflow if
+the
+recursion depth exceeds the system’s maximum stack size. In Python, the
+interpreter raises a
+RecursionError in such cases.
+Example program runs:
+Tab 1
+Tab 2
+Tab 3
+Example solution contains 32 lines of code.
+A10_T6 Sorting algorithm speed tests
+Create a menu-driven program which is able to measure nano seconds spent on sorting. In this
+exercise, use datasets A10_D10.txt, A10_D100.txt and A10_1000.txt.
+1. Implement and/or use three sorting algorithm:
+◦ Built-in sorted
+◦ Bubble sort
+◦ Quick sort
+2. Build menu-driven program with 4 options
+1 - Read dataset values
+2 - Measure speeds
+3 - Save results
+0 - Exit
+Measure the sorting time on ascending order using the “time.perf_counter_ns()” function. Sorting
+time can be calculated by subtracting starting time from the stopping time.
+Functions can also be passed as an argument to other functions. Just omit the parentheses () when
+doing so. The datatype is Callable which can be imported from the typing library.
+·
+Program starting.
+Insert factorial: 1
+Factorial 1!
+1 = 1
+Program ending.
+·
+·
+·
+·
+· ·
+·
+1
+2
+3
+4
+5
+6
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+9 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 10 =====
+Also copy the original dataset using for example copy.deepcopy function so that the next sorting
+algorithm doesn’t receive already sorted array. Import the copy module first.
+See code examples below:
+import copy
+import time
+from typing import Callable
+def readValues(PValues: list[int|float]) -> None:
+# clear values list to ensure no duplicate data (reading twice)
+# open filehandle
+# read line-by-line
+#
+# parse value(int) from line(str + '\n')
+#
+# append value into the values list
+# close filehandle
+return None
+def quickSort(PNums: list[int]) -> list[int]:
+# https://en.wikipedia.org/wiki/Bubble_sort
+return PNums
+def bubbleSort(PNums: list[int]) -> list[int]:
+# https://en.wikipedia.org/wiki/Quicksort
+return PNums
+def measureSortingTime(PSortingAlgorithm: Callable, PArr: list[int]) -> int:
+StartTime = time.perf_counter_ns()
+PSortingAlgorithm(PArr) # param is function
+EndTime = time.perf_counter_ns()
+ElapsedTime = EndTime - StartTime
+return ElapsedTime
+def main() -> None:
+# 1. Initialize
+Values: list[int] = []
+Results: list[str] = []
+# 2. Operate
+print("Program starting.")
+readValues(Values)
+# ...
+# pass algorithm into the measureSortingTime function # import copy
+BuiltinSortedTimeNs = measureSortingTime(sorted, copy.deepcopy(Values))
+BubbleSortTimeNs = measureSortingTime(bubbleSort, copy.deepcopy(Values))
+# check if
+# 3. Cleanup
+Values.clear()
+Results.clear()
+print("Program ending.")
+return None
+Example program run:
+Note! the speed results may vary. Measuring speeds using “A10_D100.txt” or “A10_D1000.txt”, the
+built-in sorted should be the quickest, followed by quick sort and slowest sorting algorithm should be
+bubble sort..
+Tab 1
+Tab 2
+Tab 3
+·
+·
+·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+···· ·
+·
+···· ·
+·
+···· ··· ·
+·
+·
+·
+· ·
+···· ··· ·
+·
+·
+·
+·
+·
+···· ·
+·
+····
+·
+·
+·
+·
+·
+···· ·
+····
+·
+·
+·
+·
+·
+···· ·
+····
+·
+·
+·
+·
+·
+·
+·
+····
+· ·
+····
+· ·
+·
+·
+····
+· ·
+····
+· ·
+· ·
+····
+·
+·
+·
+·
+···· ·
+·
+····
+·
+· ·
+····
+·
+· ·
+···· ·
+·
+····
+·
+····
+···· ·
+········ ·
+·
+·
+·
+·
+·
+· ·
+·
+········
+· ·
+·
+········
+· ·
+·
+········ ·
+·
+·
+···· ·
+·
+····
+····
+····
+·
+····
+·
+Program starting.
+·
+1
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+10 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 11 =====
+Saved results in files:
+• A10_D10_Results.txt
+• A10_D100_Results.txt
+• A10_D1000_Results.txt
+Tab 1
+Tab 2
+Tab 3
+Example solution contains 152 lines of code.
+A10_T7 Minesweeper field
+Options:
+1 - Read dataset values
+2 - Measure speeds
+3 - Save results
+0 - Exit
+Your choice: 1
+Insert dataset filename: A10_D10.txt
+Options:
+1 - Read dataset values
+2 - Measure speeds
+3 - Save results
+0 - Exit
+Your choice: 2
+Measured speeds for dataset 'A10_D10.txt':
+- Built-in sorted 16083 ns
+- Buble sort 53875 ns
+- Quick sort 49458 ns
+Options:
+1 - Read dataset values
+2 - Measure speeds
+3 - Save results
+0 - Exit
+Your choice: 3
+Insert results filename: A10_D10_Results.txt
+Options:
+1 - Read dataset values
+2 - Measure speeds
+3 - Save results
+0 - Exit
+Your choice: 0
+Exiting program.
+Program ending.
+· ·
+·
+·
+· ·
+·
+· ·
+·
+· ·
+·
+·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+· ·
+·
+· ·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+· ·
+·
+· ·
+·
+·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+· ·
+·
+· ·
+·
+·
+·
+·
+Measured speeds for dataset 'A10_D10.txt':
+- Built-in sorted 16083 ns
+- Buble sort 53875 ns
+- Quick sort 49458 ns
+·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+· ·
+·
+·
+·
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+1
+2
+3
+4
+5
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+11 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 12 =====
+Minesweeper is a classic puzzle game where player uncovers tiles on a
+grid while avoiding hidden
+mines. The goal is to clear the board by
+revealing all non-mine tiles or flagging all mines without
+triggering
+one.
+The entire Minesweeper game can be implemented in approximately 500
+lines of Python or JavaScript
+code, depending on the approach and
+complexity. This exercise aims to guide you on this journey by
+introducing the first step of game development, which is the board
+creation (~150 lines of code).
+Design three Python functions to create a minefield for the Minesweeper game:
+"""
+Ready minefield below
+[
+[9, 3, 9, 3, 1, 0], # row 1
+[1, 3, 9, 9, 1, 0], # row 2
+[1, 2, 3, 2, 1, 0], # row 3
+[1, 9, 1, 0, 1, 1], # row 4
+[2, 3, 2, 1, 1, 9], # row 5
+[9, 2, 9, 1, 1, 1], # row 6
+[1, 2, 1, 1, 0, 0]
+# row 7
+]
+Numbers:
+0 - zero nearby mines
+1 - one nearby mine
+2 - two nearby mines
+3 - three nearby mines
+4 - four nearby mines
+5 - five nearby mines
+6 - six nearby mines
+7 - seven nearby mines
+8 - eight nearby mines
+9 - mine
+"""
+import random
+random.seed(1234)
+def layMines(PMineField: list[list[int]], PMines: int):
+"""
+The "PMineField" is pre-initialized 2d matrix with zeros.
+[
+[0, 0, 0, 0, 0, 0], # row 1
+[0, 0, 0, 0, 0, 0], # row 2
+[0, 0, 0, 0, 0, 0], # row 3
+[0, 0, 0, 0, 0, 0], # row 4
+[0, 0, 0, 0, 0, 0], # row 5
+[0, 0, 0, 0, 0, 0], # row 6
+[0, 0, 0, 0, 0, 0]
+# row 7
+]
+·
+·
+··
+·
+·
+·
+·
+·
+· ·
+·
+··
+·
+·
+·
+·
+·
+· ·
+·
+··
+·
+·
+·
+·
+·
+· ·
+·
+··
+·
+·
+·
+·
+·
+· ·
+·
+··
+·
+·
+·
+·
+·
+· ·
+·
+··
+·
+·
+·
+·
+·
+· ·
+·
+··
+·
+·
+·
+·
+·
+·· ·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+·
+·
+·
+····
+····
+·
+·
+·
+·
+·
+·
+·
+····
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+·· ·
+·
+····
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+12 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 13 =====
+Randomly places mines to the PMineField.
+[
+[9, 0, 9, 0, 0, 0], # row 1
+[0, 0, 9, 9, 0, 0], # row 2
+[0, 0, 0, 0, 0, 0], # row 3
+[0, 9, 0, 0, 0, 0], # row 4
+[0, 0, 0, 0, 0, 9], # row 5
+[9, 0, 9, 0, 0, 0], # row 6
+[0, 0, 0, 0, 0, 0]
+# row 7
+]
+"""
+return None
+def calculateNearbys(PMineField: list[list[int]]) -> None:
+"""
+Expects 2d-matrix with mines layed:
+[
+[9, 0, 9, 0, 0, 0], # row 1
+[0, 0, 9, 9, 0, 0], # row 2
+[0, 0, 0, 0, 0, 0], # row 3
+[0, 9, 0, 0, 0, 0], # row 4
+[0, 0, 0, 0, 0, 9], # row 5
+[9, 0, 9, 0, 0, 0], # row 6
+[0, 0, 0, 0, 0, 0]
+# row 7
+]
+Calculates nearby mines:
+[
+[9, 3, 9, 3, 1, 0], # row 1
+[1, 3, 9, 9, 1, 0], # row 2
+[1, 2, 3, 2, 1, 0], # row 3
+[1, 9, 1, 0, 1, 1], # row 4
+[2, 3, 2, 1, 1, 9], # row 5
+[9, 2, 9, 1, 1, 1], # row 6
+[1, 2, 1, 1, 0, 0]
+# row 7
+]
+"""
+return None
+def generateMinefield(
+PMineField: list[list[int]],
+PRows: int,
+PCols: int,
+PMines: int) -> None:
+"""
+Takes empty "PMineField" list and amount of rows, columns and mines as parameters.
+1. Clear 2D-Matrix
+2. Initializes "PMineField" list with zeros using PRows and then PCols
+for i in range(PRows): # ...
+PMineField.append([])
+for _ in range(PCols):
+PMineField[i].append(0)
+3. Lay mines
+4. Calculate nearbys
+"""
+return None
+def main() -> None:
+"""
+Create a menu-driven program where user can generate boards for the
+Minesweeper game.
+Option 1: Generate minesweeper board
+- Ask amount of rows, columns and mines
+····
+·
+·
+·
+·
+·
+····
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+·· ·
+·
+····
+····
+····
+·
+·
+·
+·
+·
+····
+····
+·
+·
+·
+·
+····
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+· ·
+·
+········
+·
+·
+·
+·
+·
+·· ·
+·
+····
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+13 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 14 =====
+- Create board and store into memory
+Option 2: Show generated board
+Option 3: Save board
+- Ask filename and save values in comma-separated format (see below).
+Option 0: Exit
+## Saved text file content start ##
+9,3,9,3,1,0
+1,3,9,9,1,0
+1,2,3,2,1,0
+1,9,1,0,1,1
+2,3,2,1,1,9
+9,2,9,1,1,1
+1,2,1,1,0,0
+## Saved text file content end ##
+Each line must end in newline character '\n'
+"""
+return None
+main()
+You can add additional helper functions if needed, but the specified
+functions must remain in place
+with the provided interface and adhere to
+the described behaviour in the documentation. Functions
+layMines, calculateNearbys and generateMinefield will be extracted from the code and tested to
+ensure proper functionality and validation.
+Note! in this exercise, avoid using multiple program files. Create one python file A10_T7.py.
+Example program runs:
+Tab 1
+Tab 2
+Tab 3
+Program starting.
+Options:
+1 - Generate minesweeper board
+2 - Show generated board
+3 - Save generated board
+0 - Exit
+Your choice: 1
+Insert rows: 4
+Insert columns: 6
+Insert mines: 10
+Options:
+1 - Generate minesweeper board
+2 - Show generated board
+3 - Save generated board
+0 - Exit
+Your choice: 2
+[9, 9, 9, 2, 9, 9]
+[3, 4, 4, 3, 3, 2]
+[3, 9, 3, 9, 2, 1]
+[9, 9, 3, 2, 9, 1]
+Options:
+1 - Generate minesweeper board
+2 - Show generated board
+3 - Save generated board
+0 - Exit
+Your choice: 0
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+· ·
+·
+·
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+14 of 15
+11/28/2026, 9:39 PM
+
+===== PAGE 15 =====
+Example solution contains 142 lines of code.
+With more programming this could be converted to actual Minesweeper game.
+You can find more sources for learning at ponet.fi/projects/minesweeper/:
+• game - playable version
+• main.js - program logic
+• main.css - styles
+• sprite - icons
+Exiting program.
+Program ending.
+30
+31
+32
+A10_Tasks.en
+https://moodle.lut.fi/pluginfile.php/3115020/mod_resource/content/2/...
+15 of 15
+11/28/2026, 9:39 PM

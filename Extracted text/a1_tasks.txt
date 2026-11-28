@@ -1,0 +1,129 @@
+Source file: a1_tasks.pdf
+Pages: 4
+
+===== PAGE 1 =====
+A1_T1 First Python program
+Make a program using Python programming language that prints following on the screen:
+Hello Python program!
+1. Write filename to be “A1_T1.py”
+2. Make sure the file extension is selected to be “.py” (Save as type: Python files)
+Example program run:
+Hello Python program!
+A1_T2 Print variables
+Create a Python file and name it “A1_T2.py”. Then make the program to do the following
+proceedures:
+1. Assign variable Name1 with string “John”
+2. Print variable Name1
+3. Assign variable Name2 with string “Harry”
+4. Print variable Name2
+5. Print variables Name1 and Name2 on the same row separated by a space character
+6. Print “{Name1} is eating ice cream with {Name2}”.
+7. Print “John and Harry are friends” by using the previously defined variables.
+Example program run:
+John
+Harry
+John Harry
+John is eating ice cream with Harry
+John and Harry are friends
+A1_T3 Ask name
+Create a Python program which:
+1. Asks “What is your name: ” and collects the input value into Name variable
+a1_tasks
+https://moodle.lut.fi/pluginfile.php/3114980/mod_resource/content/9/A...
+1 of 4
+11/28/2026, 9:36 PM
+
+===== PAGE 2 =====
+2. Prints message: “Hi there {Name}”
+Note! the test the code multiple times with different inputs.
+Example program run:
+What is your name: John
+Hi there John
+A1_T4 Printing and math operations
+Make Python program and add following procedures to it:
+1. Assign value 47 to variable Num1
+2. Assign value 102 to a variable Num2
+3. Sum variables Num1 and Num2, and put the result into Sum variable
+4. Subtract Num1 from Num2, then store the result in the Diff variable.
+5. Multiply Sum and Diff, then place the resulting product in Product.
+6. Print the sum operation “{Num1} + {Num2} = {Sum}”
+7. Print the sub operation “{Num2} - {Num1} = {Diff}”
+8. Print the multiply operation “{Sum} * {Diff} = {Product}”
+9. Print the sum, sub and multiply operations together. See “program run” below.
+Example program run:
+47 + 102 = 149
+102 - 47 = 55
+149 * 55 = 8195
+( 47 + 102 ) * ( 102 - 47 ) = 8195
+A1_T5 Calculate area (TEST TASK)
+Make a Python program which can take user inputs and convert them into integers.
+1. Print “Calculate the area of a wall.”
+2. Prompt user
+1. “Enter the width in meters: ”
+2. Store the input value into Feed variable.
+3. Convert the Feed variable into an integer and store it in Width variable
+4. Prompt user
+1. “Enter the height in meters: ”
+2. store the input value into Feed variable.
+5. Convert the Feed variable into an integer and store it in Height variable
+6. Print “Width is {Width} m and height is {Height} m.”
+a1_tasks
+https://moodle.lut.fi/pluginfile.php/3114980/mod_resource/content/9/A...
+2 of 4
+11/28/2026, 9:36 PM
+
+===== PAGE 3 =====
+7. Multiply Width and Height, then store the result in Area variable
+8. Display results to the user: “The wall will be {Area} square meters.”
+Try the program with different inputs e.g. decimals. Notice any problems in the program?
+Are you able to solve the issue?
+The test environment(GitHub Classroom) may run your code multiple times with
+different integer values.
+Example program run:
+Calculate the area of a wall.
+Enter the width in meters: 2
+Enter the height in meters: 3
+Width is 2 m and height is 3 m.
+The wall will be 6 square meters.
+A1_T6 Calculate remainder (TEST
+TASK)
+Create a Python program that is able to calculate remainder. Remainder can be calculated
+using modulo “%” operator. See also “modulus” example in W3Schools.
+1. Prompt user “Insert an integer: ” and assign the input value into Feed variable
+2. Convert the Feed into an integer and assign it to Value variable
+3. Calculate the remainder of the Value when divided by 2 and assign it to the
+Remainder variable.
+4. Print the inserted value “Value is {Value}”
+5. Print the remainder value “The remainder is {Remainder} when {Value} is 
+divided by 2.”
+Example program run:
+Insert an integer: 479
+Value is 479
+The remainder is 1 when 479 is divided by 2.
+A1_T7 Fuel consumption
+Create a Python program that is able to calculate car’s fuel
+consumption (diesel or petrol)
+and present the consumption in liters per
+100km “x l per 100 km”
+1. Print info message “Calculate fuel consumtion.”
+a1_tasks
+https://moodle.lut.fi/pluginfile.php/3114980/mod_resource/content/9/A...
+3 of 4
+11/28/2026, 9:36 PM
+
+===== PAGE 4 =====
+2. Ask “Enter travel distance(kilometers): ” and store the value to Feed variable
+3. Convert the Feed into an integer and assign it to Distance variable
+4. Ask “Enter fuel usage(liters): ”
+5. Convert the Feed into an integer and assign it to FuelUsage variable
+6. Calculate the Consumption for 100 km
+7. Convert the Consumption back to an integer
+8. Print “Fuel consumption is {Consumption} l per 100 km”
+Calculate fuel consumption.
+Enter travel distance(kilometers): 200
+Enter fuel usage(liters): 20
+Fuel consumption is 10 l per 100 km
+a1_tasks
+https://moodle.lut.fi/pluginfile.php/3114980/mod_resource/content/9/A...
+4 of 4
+11/28/2026, 9:36 PM
